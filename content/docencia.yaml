@@ -1,3 +1,12 @@
+- _key: jesus_servidor_practica
+  company: "Colegio Jesús Servidor"
+  position:
+    - !es "Profesor en Práctica Profesional — Matemática, 7° Básico"
+    - !en "Student Teacher — Mathematics, 7th Grade"
+  start_date: "2026-03"
+  end_date: "2026-12"
+  location: "Peñalolén, RM, Chile"
+
 - _key: uchile_cc5308_profesor
   company: "Universidad de Chile"
   position:
