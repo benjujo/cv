@@ -11,10 +11,12 @@
       - "Desarrollo backend de aplicación web usando Django y django-rest-framework en conjunto con Celery para tareas programadas. Dockerizado para el despliegue."
       - "Diseño de la arquitectura para despliegue en la nube AWS usando EC2, S3, RDS, ECR, SES y CloudFront."
       - "Despliegue automático del frontend en React usando GitHub Actions, AWS S3 y CloudFront."
+      - "Desarrollo full-stack del producto: frontend en React con Expo, publicado en App Store y Google Play."
     - !en
       - "Backend development using Django and django-rest-framework with Celery for task scheduling, dockerized for deployment."
       - "Architecture design for deployment on AWS cloud using EC2, S3, RDS, ECR, SES, and CloudFront."
       - "Automatic deployment for React frontend using GitHub Actions, AWS S3, and CloudFront."
+      - "Full-stack product development: React frontend built with Expo and published on the App Store and Google Play."
 - _key: bloqzilla
   company: "Bloqzilla SpA"
   position:

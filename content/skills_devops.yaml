@@ -19,8 +19,8 @@
     - !es "Frontend"
     - !en "Frontend"
   details:
-    - !es "React, JavaScript"
-    - !en "React, JavaScript"
+    - !es "React, Expo, JavaScript"
+    - !en "React, Expo, JavaScript"
 - _key: additional
   label:
     - !es "Otras Herramientas"
