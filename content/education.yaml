@@ -2,10 +2,9 @@
   institution: "Pontificia Universidad Católica de Chile"
   area:
     - !es "Pedagogía en Educación Media, Mención Matemática"
-    - !en "Secondary Education Pedagogy"
+    - !en "Secondary Education Pedagogy, Mathematics"
   degree: "Lic"
-  start_date: "2026"
-  end_date: "present"
+  date: "2026"
   location: "Santiago, Chile"
 - _key: uchile_msc
   institution: "Universidad de Chile"
